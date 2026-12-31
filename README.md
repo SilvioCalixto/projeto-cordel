@@ -1,20 +1,13 @@
-# projeto-cordel
+# projeto-cordel — Cordel Moderno (2022)
 
-Projeto do Cordel de Milton Duarte
+Página única que montei em setembro de 2022 para apresentar o poema "Cordel Moderno", de Milton Duarte (o texto-fonte está em `cordel-moderno.txt`). Foi um exercício de estudo de HTML e CSS — o mesmo desafio também aparece como `d012` no repositório `html-css` — e não é um projeto em andamento.
 
-## Tecnologias
+## O que foi praticado
 
-- HTML
+- Estrutura semântica simples: cabeçalho, seções de versos e rodapé.
+- Efeito parallax com `background-attachment: fixed` nas seções de imagem (`imagens/background001.jpg` e `background002.jpg`).
+- Tipografia responsiva com unidades de viewport (`vw`/`vh`) e fontes do Google Fonts (Passion One e Sriracha), declaradas como variáveis CSS em `estilo/style.css`.
 
-## Estrutura
+## Como abrir
 
-- `cordel-moderno.txt`
-- `estilo`
-- `imagens`
-- `index.html`
-
-## Autor
-
-Silvio Calixto da Silva — desenvolvedor em transição para TI, concluindo Análise e Desenvolvimento de Sistemas na FATEC.
-LinkedIn: https://www.linkedin.com/in/silviocalixto/
-Portfólio: https://novadev.site.je/
+Abra o `index.html` direto no navegador. Só as fontes dependem de internet; o resto é HTML e CSS puros, sem build.
